@@ -5,11 +5,11 @@
 //              in Ruhe einmal in bester Qualität, während einer Fahrt kleiner und schnell.
 //   Schicht 1  alles Bewegte (Figuren, Rauch, Wasser, Leute, Zug). In jedem Bild neu, mit richtiger Verdeckung.
 import * as THREE from '../vendor/three.min.js';
-import { Bauer, Schilderwand, welt, stadtMaterial } from './bauer.js?v=2f1eda70fa';
-import { PLATZ, Kataster } from './plan.js?v=2f1eda70fa';
-import { gelaendeBauen, bodenMalen, lichtMalen, flussBauen, wildnis } from './natur.js?v=2f1eda70fa';
-import { orteBauen, stadtFuellen, farmBauen } from './orte.js?v=2f1eda70fa';
-import { Licht } from './licht.js?v=2f1eda70fa';
+import { Bauer, Schilderwand, welt, stadtMaterial } from './bauer.js?v=47b709c2ad';
+import { PLATZ, Kataster } from './plan.js?v=47b709c2ad';
+import { gelaendeBauen, bodenMalen, lichtMalen, flussBauen, wildnis } from './natur.js?v=47b709c2ad';
+import { orteBauen, stadtFuellen, farmBauen } from './orte.js?v=47b709c2ad';
+import { Licht } from './licht.js?v=47b709c2ad';
 
 const atmen = () => new Promise((f) => setTimeout(f, 0));
 const weich = (t) => t * t * t * (t * (t * 6 - 15) + 10);

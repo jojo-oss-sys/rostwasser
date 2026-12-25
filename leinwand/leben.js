@@ -1,10 +1,10 @@
 // Alles, was sich in der Stadt bewegt: Rauch, Lichtschein, Leute, Kutsche, Vögel, Windräder, Fahnen, Fähre, Zug.
 import * as THREE from '../vendor/three.min.js';
-import { M, welt, wuerfel } from './bauer.js?v=2f1eda70fa';
-import { BEWEGT } from './stadt.js?v=2f1eda70fa';
-import { STRASSEN, PLATZ, GLEIS, wegZwischen } from './plan.js?v=2f1eda70fa';
-import { hoehe, WASSER } from './natur.js?v=2f1eda70fa';
-import * as H from './haeuser.js?v=2f1eda70fa';
+import { M, welt, wuerfel } from './bauer.js?v=47b709c2ad';
+import { BEWEGT } from './stadt.js?v=47b709c2ad';
+import { STRASSEN, PLATZ, GLEIS, wegZwischen } from './plan.js?v=47b709c2ad';
+import { hoehe, WASSER } from './natur.js?v=47b709c2ad';
+import * as H from './haeuser.js?v=47b709c2ad';
 
 const schicht = (o) => { o.traverse((x) => x.layers.set(BEWEGT)); return o; };
 const klemm = (x, a, b) => Math.max(a, Math.min(b, x));

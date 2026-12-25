@@ -1,5 +1,5 @@
 // Häuser und Kleinkram für die Stadt. Alles wird im Ursprung gebaut, die Vorderseite zeigt nach +z.
-import { M } from './bauer.js?v=2f1eda70fa';
+import { M } from './bauer.js?v=47b709c2ad';
 
 export const HOLZ = 0x8a6440, HELLHOLZ = 0xb18a5c, DUNKELHOLZ = 0x4b3020, CREME = 0xeadcbd, EISEN = 0x3b3a3c;
 const WAND = [0x9a6a44, 0x7c5a3e, 0xad8054, 0xa5472f, 0x6d8a70, 0x5b7f8e, 0xc4963f, 0xd8c296, 0xb56f56, 0x4c7f7a, 0x8b7b67, 0xc08a4c, 0x8e5038, 0x7f8f5a];

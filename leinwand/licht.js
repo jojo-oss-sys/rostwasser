@@ -1,7 +1,7 @@
 // Tageszeiten: Sonne, Mond, Himmel, Nebel. Die „Stunde“ läuft stufenlos:
 //   12 Mittag · 18,5 Abendsonne · 24 Mitternacht · 29,5 Morgenrot · 36 wieder Mittag
 import * as THREE from '../vendor/three.min.js';
-import { welt } from './bauer.js?v=2f1eda70fa';
+import { welt } from './bauer.js?v=47b709c2ad';
 
 const V = (x, y, z) => new THREE.Vector3(x, y, z).normalize(), F = (h) => new THREE.Color(h);
 const STUFEN = [

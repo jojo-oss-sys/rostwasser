@@ -2,7 +2,7 @@
 //   o    das Öffentliche (Leinwand)      → oeffentlich(p)
 //   ich  das Private (eigenes Handy)     → privat(p, id)
 // und geben eine Eingabe zurück, wie sie auch vom Handy käme.
-import { LAGER, FLUCHT, REICHWEITE, ABSTAND } from '../gemeinsam/karte.js?v=2f1eda70fa';
+import { LAGER, FLUCHT, REICHWEITE, ABSTAND } from '../gemeinsam/karte.js?v=47b709c2ad';
 
 const nah = (d) => (d <= 1 ? 1 : 0.5 ** (d - 1));
 function bestes(liste, wert, zufall) {

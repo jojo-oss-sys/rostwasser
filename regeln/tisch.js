@@ -1,8 +1,8 @@
 // Der Spieltisch: wer sitzt da, läuft eine Partie, wie lange ist noch Zeit?
 // Hält Uhr, Computer-Mitspieler und Pausen – die Regeln selbst stehen in spiel.js.
 // Läuft in Node und im Browser.
-import { neuePartie, wartetAuf, eingabe, zuruecknehmen, weiter, oeffentlich, privat, istSzene, BESETZUNG, VORGABEN, LAENGEN, MIN_SPIELER, MAX_SPIELER } from './spiel.js?v=2f1eda70fa';
-import { botWahl } from './bots.js?v=2f1eda70fa';
+import { neuePartie, wartetAuf, eingabe, zuruecknehmen, weiter, oeffentlich, privat, istSzene, BESETZUNG, VORGABEN, LAENGEN, MIN_SPIELER, MAX_SPIELER } from './spiel.js?v=47b709c2ad';
+import { botWahl } from './bots.js?v=47b709c2ad';
 
 // Bedenkzeit je Phase in Sekunden (Tempo „normal“)
 const ZEITEN = { rollen: 120, tag: 180, haft: 60, nacht: 75, morgen: 90, showdown: 120 };

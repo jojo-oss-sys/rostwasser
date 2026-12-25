@@ -1,10 +1,10 @@
 // Die Spielfiguren als große, lackierte Holzfiguren in der Stadt, dazu Goldbarren und der Käfig.
 import * as THREE from '../vendor/three.min.js';
 import { mergeGeometries } from '../vendor/three.min.js';
-import { FIGUREN } from '../gemeinsam/figuren.js?v=2f1eda70fa';
-import { welt } from './bauer.js?v=2f1eda70fa';
-import { BEWEGT } from './stadt.js?v=2f1eda70fa';
-import { PLATZ, wegZwischen } from './plan.js?v=2f1eda70fa';
+import { FIGUREN } from '../gemeinsam/figuren.js?v=47b709c2ad';
+import { welt } from './bauer.js?v=47b709c2ad';
+import { BEWEGT } from './stadt.js?v=47b709c2ad';
+import { PLATZ, wegZwischen } from './plan.js?v=47b709c2ad';
 
 const GROESSE = 4.5;   // 1 Einheit im Modell = 4,5 Meter in der Stadt
 const farbe = (h) => new THREE.Color(h);

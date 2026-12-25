@@ -1,12 +1,12 @@
 // Das Handy: anmelden, geheime Rolle, Auswahl in jeder Phase, Briefe, Notizbuch, Regeln.
 // Alle Handys sehen gleich aus und jeder muss gleich oft tippen – so verrät das Handy nichts.
-import { ORTE, WEGE, REICHWEITE } from '../gemeinsam/karte.js?v=2f1eda70fa';
-import { Verbindung, h, restzeit, uhrText } from '../gemeinsam/verbindung.js?v=2f1eda70fa';
-import { FIGUREN, portraet, ROLLENBILD } from '../gemeinsam/figuren.js?v=2f1eda70fa';
-import { Z } from '../gemeinsam/zeichen.js?v=2f1eda70fa';
-import * as T from '../gemeinsam/texte.js?v=2f1eda70fa';
-import { NETZ, CODE } from '../gemeinsam/modus.js?v=2f1eda70fa';
-import { FunkLeitung } from '../gemeinsam/funk.js?v=2f1eda70fa';
+import { ORTE, WEGE, REICHWEITE } from '../gemeinsam/karte.js?v=47b709c2ad';
+import { Verbindung, h, restzeit, uhrText } from '../gemeinsam/verbindung.js?v=47b709c2ad';
+import { FIGUREN, portraet, ROLLENBILD } from '../gemeinsam/figuren.js?v=47b709c2ad';
+import { Z } from '../gemeinsam/zeichen.js?v=47b709c2ad';
+import * as T from '../gemeinsam/texte.js?v=47b709c2ad';
+import { NETZ, CODE } from '../gemeinsam/modus.js?v=47b709c2ad';
+import { FunkLeitung } from '../gemeinsam/funk.js?v=47b709c2ad';
 
 const $ = (id) => document.getElementById(id);
 const html = (el, t) => { if (el._t === t) return false; el._t = t; el.innerHTML = t; return true; };

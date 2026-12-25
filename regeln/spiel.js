@@ -13,7 +13,7 @@
 //          → ankunft → showdown → durchsuchung → ende
 // bewegung, verhaftung, daemmerung, anzeigen, ankunft und durchsuchung sind Szenen: da tippt niemand,
 // die Leinwand zeigt etwas, danach geht es mit weiter() von selbst weiter.
-import { ORTE, LAGER, FLUCHT, START, GEFAENGNIS, REICHWEITE, inReichweite } from '../gemeinsam/karte.js?v=2f1eda70fa';
+import { ORTE, LAGER, FLUCHT, START, GEFAENGNIS, REICHWEITE, inReichweite } from '../gemeinsam/karte.js?v=47b709c2ad';
 
 export const SZENEN = ['bewegung', 'verhaftung', 'daemmerung', 'anzeigen', 'ankunft', 'durchsuchung'];
 export const MIN_SPIELER = 4, MAX_SPIELER = 8;

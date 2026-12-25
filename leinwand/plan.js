@@ -1,6 +1,6 @@
 // Der Stadtplan: wo liegt was? Maße in Metern, x nach rechts, z zum Betrachter hin (Süden = unten im Bild).
 import * as THREE from '../vendor/three.min.js';
-import { WEGE } from '../gemeinsam/karte.js?v=2f1eda70fa';
+import { WEGE } from '../gemeinsam/karte.js?v=47b709c2ad';
 
 // Plätze der 13 Orte (hier stehen die Figuren)
 export const PLATZ = {

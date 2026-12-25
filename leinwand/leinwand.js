@@ -1,18 +1,18 @@
 // Die Leinwand: zeigt die Stadt, führt durch die Phasen und spielt die Szenen.
 //
 // Tasten: R Spielregeln · Q QR-Code · Enter weiter / Szene überspringen · P Pause · A Partie abbrechen · M Ton · F Vollbild
-import { Stadt } from './stadt.js?v=2f1eda70fa';
-import { belebe } from './leben.js?v=2f1eda70fa';
-import { Figuren } from './figuren3d.js?v=2f1eda70fa';
-import { Klang } from './klang.js?v=2f1eda70fa';
-import { PLATZ } from './plan.js?v=2f1eda70fa';
-import { ORTE } from '../gemeinsam/karte.js?v=2f1eda70fa';
-import { Verbindung, h, restzeit, uhrText } from '../gemeinsam/verbindung.js?v=2f1eda70fa';
-import { NETZ } from '../gemeinsam/modus.js?v=2f1eda70fa';
-import { FIGUREN, portraet } from '../gemeinsam/figuren.js?v=2f1eda70fa';
-import { Z } from '../gemeinsam/zeichen.js?v=2f1eda70fa';
-import * as T from '../gemeinsam/texte.js?v=2f1eda70fa';
-import * as B from './tafeln.js?v=2f1eda70fa';
+import { Stadt } from './stadt.js?v=47b709c2ad';
+import { belebe } from './leben.js?v=47b709c2ad';
+import { Figuren } from './figuren3d.js?v=47b709c2ad';
+import { Klang } from './klang.js?v=47b709c2ad';
+import { PLATZ } from './plan.js?v=47b709c2ad';
+import { ORTE } from '../gemeinsam/karte.js?v=47b709c2ad';
+import { Verbindung, h, restzeit, uhrText } from '../gemeinsam/verbindung.js?v=47b709c2ad';
+import { NETZ } from '../gemeinsam/modus.js?v=47b709c2ad';
+import { FIGUREN, portraet } from '../gemeinsam/figuren.js?v=47b709c2ad';
+import { Z } from '../gemeinsam/zeichen.js?v=47b709c2ad';
+import * as T from '../gemeinsam/texte.js?v=47b709c2ad';
+import * as B from './tafeln.js?v=47b709c2ad';
 
 const $ = (id) => document.getElementById(id), body = document.body;
 const SZENEN = ['bewegung', 'verhaftung', 'daemmerung', 'anzeigen', 'ankunft', 'durchsuchung'];
@@ -369,7 +369,7 @@ let hinweisUhr; function hinweis(t, ms = 4000) { const n = $('hinweis'); n.textC
    Los geht's
 ------------------------------------------------------------------ */
 // Ohne Spielserver (Internetseite) führt dieser Browser selbst den Tisch
-const netz = NETZ ? await (await import('./gastgeber.js?v=2f1eda70fa')).eroeffnen() : null;
+const netz = NETZ ? await (await import('./gastgeber.js?v=47b709c2ad')).eroeffnen() : null;
 const v = new Verbindung(() => ({ t: 'leinwand' }), (m) => { if (m.t === 'stand') neuerStand(m); else if (m.t === 'fehler') hinweis(m.text); }, (da) => { if (da) $('hinweis').classList.remove('da'); else hinweis('Verbindung zum Spielserver verloren. Läuft das Fenster noch?', 0); }, netz?.oeffnen);
 // Der Bildschirm der Leinwand soll beim Reden nicht ausgehen
 let wach = null;

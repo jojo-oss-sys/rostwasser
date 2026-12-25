@@ -1,8 +1,8 @@
 // Die 13 Spielorte und die Stadt dazwischen.
-import { M } from './bauer.js?v=2f1eda70fa';
-import { PLATZ, STRASSEN, GLEIS, Kataster, flussAbstand } from './plan.js?v=2f1eda70fa';
-import * as H from './haeuser.js?v=2f1eda70fa';
-import { hoehe } from './natur.js?v=2f1eda70fa';
+import { M } from './bauer.js?v=47b709c2ad';
+import { PLATZ, STRASSEN, GLEIS, Kataster, flussAbstand } from './plan.js?v=47b709c2ad';
+import * as H from './haeuser.js?v=47b709c2ad';
+import { hoehe } from './natur.js?v=47b709c2ad';
 
 const { HOLZ, HELLHOLZ, DUNKELHOLZ, CREME, EISEN } = H;
 

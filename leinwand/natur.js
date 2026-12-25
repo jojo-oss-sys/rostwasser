@@ -1,10 +1,10 @@
 // Die Landschaft: Gelände, gemalter Boden mit Straßen, Fluss, Tafelberge, Gebirge, Pflanzen.
 // Im Westen rote Wüste mit der Schlucht, im Osten grünes Gebirge, unten der Fluss.
 import * as THREE from '../vendor/three.min.js';
-import { M, wuerfel, linear, welt } from './bauer.js?v=2f1eda70fa';
-import { PLATZ, STRASSEN, FLUSS, GLEIS, flussAbstand, abstandZuLinie } from './plan.js?v=2f1eda70fa';
-import { ORTE } from '../gemeinsam/karte.js?v=2f1eda70fa';
-import * as H from './haeuser.js?v=2f1eda70fa';
+import { M, wuerfel, linear, welt } from './bauer.js?v=47b709c2ad';
+import { PLATZ, STRASSEN, FLUSS, GLEIS, flussAbstand, abstandZuLinie } from './plan.js?v=47b709c2ad';
+import { ORTE } from '../gemeinsam/karte.js?v=47b709c2ad';
+import * as H from './haeuser.js?v=47b709c2ad';
 
 const klemm = (x, a, b) => Math.max(a, Math.min(b, x));
 const weich = (a, b, x) => { const t = klemm((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };

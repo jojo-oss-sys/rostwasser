@@ -3,7 +3,7 @@
 // im Browser der Leinwand (leinwand/gastgeber.js, für das Spiel ohne eigenen Server).
 //
 // Ein Gerät ist { art: null | 'leinwand' | 'handy', wer: id | null, senden(m) }.
-import { Tisch } from './tisch.js?v=2f1eda70fa';
+import { Tisch } from './tisch.js?v=47b709c2ad';
 
 export class Zentrale {
   // zusatz(): Angaben nur für die Leinwand; gemeldet(): nach jeder Änderung (zum Sichern)

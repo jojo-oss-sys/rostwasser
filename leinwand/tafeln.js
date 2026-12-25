@@ -1,10 +1,10 @@
 // Die großen Tafeln der Leinwand als HTML: Anmeldung, Rollen, Zeitung, Anzeigen, Satteltasche, Regeln, Schluss.
-import { ORTE } from '../gemeinsam/karte.js?v=2f1eda70fa';
-import { h } from '../gemeinsam/verbindung.js?v=2f1eda70fa';
-import { FIGUREN, portraet, ROLLENBILD } from '../gemeinsam/figuren.js?v=2f1eda70fa';
-import { Z } from '../gemeinsam/zeichen.js?v=2f1eda70fa';
-import * as T from '../gemeinsam/texte.js?v=2f1eda70fa';
-import { kleinanzeigenFuer } from '../gemeinsam/kleinanzeigen.js?v=2f1eda70fa';
+import { ORTE } from '../gemeinsam/karte.js?v=47b709c2ad';
+import { h } from '../gemeinsam/verbindung.js?v=47b709c2ad';
+import { FIGUREN, portraet, ROLLENBILD } from '../gemeinsam/figuren.js?v=47b709c2ad';
+import { Z } from '../gemeinsam/zeichen.js?v=47b709c2ad';
+import * as T from '../gemeinsam/texte.js?v=47b709c2ad';
+import { kleinanzeigenFuer } from '../gemeinsam/kleinanzeigen.js?v=47b709c2ad';
 import qrcode from '../vendor/qrcode.js';
 
 // QR-Code als Bild. Er entsteht hier im Browser, dafür braucht es kein Internet.

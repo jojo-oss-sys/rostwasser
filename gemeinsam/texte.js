@@ -1,6 +1,6 @@
 // Alle Texte des Spiels: Rollen, Phasen, Spielregeln, Zeitung, Briefe.
 // Handy und Leinwand benutzen dieselben Texte. Hier kann man gefahrlos umformulieren.
-import { ORTE } from './karte.js?v=2f1eda70fa';
+import { ORTE } from './karte.js?v=47b709c2ad';
 
 export const goldText = (n) => (n === 1 ? '1 Gold' : n + ' Gold');
 export const liste = (a, und = 'und') => (a.length <= 1 ? a.join('') : a.slice(0, -1).join(', ') + ' ' + und + ' ' + a[a.length - 1]);

@@ -1,7 +1,7 @@
 // Gastgeber: führt den Spieltisch im Browser der Leinwand, wenn es keinen eigenen Server gibt (GitHub Pages).
 // Die Leinwand spricht mit ihm wie mit einem Server, die Handys kommen über den Funkmast dazu.
-import { Zentrale } from '../regeln/zentrale.js?v=2f1eda70fa';
-import { Funkmast, neuerCode, codeLesen } from '../gemeinsam/funk.js?v=2f1eda70fa';
+import { Zentrale } from '../regeln/zentrale.js?v=47b709c2ad';
+import { Funkmast, neuerCode, codeLesen } from '../gemeinsam/funk.js?v=47b709c2ad';
 
 const SPEICHER = 'rostwasser-tisch', STUNDE = 3600 * 1000;
 

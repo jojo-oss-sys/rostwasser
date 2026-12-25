@@ -1,7 +1,7 @@
 // Startseite im Internet: Tischcode eingeben oder die Leinwand öffnen. Dazu die Spielregeln zum Aufklappen.
-import { codeLesen, CODE_LAENGE } from '../gemeinsam/funk.js?v=2f1eda70fa';
-import { VORGABEN, BESETZUNG, LAENGEN, FREMDER_BRAUCHT } from '../regeln/spiel.js?v=2f1eda70fa';
-import { regeln } from '../gemeinsam/texte.js?v=2f1eda70fa';
+import { codeLesen, CODE_LAENGE } from '../gemeinsam/funk.js?v=47b709c2ad';
+import { VORGABEN, BESETZUNG, LAENGEN, FREMDER_BRAUCHT } from '../regeln/spiel.js?v=47b709c2ad';
+import { regeln } from '../gemeinsam/texte.js?v=47b709c2ad';
 
 const $ = (id) => document.getElementById(id), feld = $('code');
 const hin = (code) => { location.href = 'handy.html#' + code; };
