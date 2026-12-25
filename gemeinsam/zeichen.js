@@ -1,0 +1,38 @@
+// Kleine Zeichen als SVG. Farbe kommt von der Schrift (currentColor).
+const S = (inhalt, o = '') => `<svg viewBox="0 0 24 24" class="z" aria-hidden="true" ${o}>${inhalt}</svg>`;
+const L = 'fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"';
+const F = 'fill="currentColor"';
+export const Z = {
+  gold: S('<path d="M5.500 17.500 8 9h8l2.500 8.500z" fill="#f2b92e" stroke="#7a5210" stroke-width="1.400" stroke-linejoin="round"/><path d="M8 9l1.400-2.500h7.200L16 9zM16 9l.600-2.500L20.500 14l-2 3.500z" fill="#ffd96b" stroke="#7a5210" stroke-width="1.400" stroke-linejoin="round"/>'),
+  stern: S(`<path d="M12 2.500l2.700 6 6.500.700-4.900 4.400 1.400 6.500L12 16.700l-5.700 3.400 1.400-6.500L2.800 9.200l6.500-.700z" ${F}/>`),
+  tasche: S(`<path d="M4 9.500C4 7 6 6 8 6h8c2 0 4 1 4 3.500V18c0 1.500-1 2.500-2.500 2.500h-11C5 20.500 4 19.500 4 18z" ${F}/><path d="M4 11c4 3.500 12 3.500 16 0" stroke="#fff" stroke-opacity=".55" stroke-width="1.500" fill="none"/><path d="M8.500 6V4.500C8.500 3.500 9.500 3 12 3s3.500.500 3.500 1.500V6" ${L}/><rect x="10.500" y="11.500" width="3" height="4" rx=".800" fill="#ffd96b"/>`),
+  maske: S(`<path d="M2.500 8.500C5 7 8.500 7 12 8.500 15.500 7 19 7 21.500 8.500c.500 4.500-1.500 7.500-4.800 7.500-2.200 0-3.400-1.600-4.700-1.600S9.500 16 7.300 16C4 16 2 13 2.500 8.500z" ${F}/><ellipse cx="7.700" cy="11.500" rx="2" ry="1.400" fill="#fff"/><ellipse cx="16.300" cy="11.500" rx="2" ry="1.400" fill="#fff"/>`),
+  wagen: S(`<path d="M3 13c0-5 2.500-8 7-8s7 3 7 8z" ${F}/><path d="M2 13h17l3-3" ${L}/><circle cx="6.500" cy="17.500" r="2.700" ${L}/><circle cx="15.500" cy="17.500" r="2.700" ${L}/>`),
+  laterne: S(`<path d="M9 5.500h6l1.500 3v8L15 19H9l-1.500-2.500v-8z" ${F}/><path d="M10 9.500h4v6h-4z" fill="#ffe08a"/><path d="M9.500 5.500C9.500 3.500 10.500 2.500 12 2.500s2.500 1 2.500 3M8 21.500h8" ${L}/>`),
+  schlaf: S(`<path d="M20 14.500A8.500 8.500 0 1 1 10 4a7 7 0 0 0 10 10.500z" ${F}/><path d="M15 4h4l-4 4.500h4" ${L}/>`),
+  haken: S(`<path d="M4.500 12.500l5 5L19.500 7" ${L.replace('2.200', '3.400')}/>`),
+  uhr: S(`<circle cx="12" cy="12.500" r="8.500" ${L}/><path d="M12 7.500v5l3.500 2" ${L}/>`),
+  gitter: S(`<rect x="3.500" y="3.500" width="17" height="17" rx="1.500" ${L}/><path d="M8 3.500v17M12 3.500v17M16 3.500v17" ${L}/>`),
+  zeitung: S(`<path d="M3.500 5h14v13.500c0 1 .800 1.500 1.500 1.500H5.500c-1.200 0-2-.800-2-2z" ${L}/><path d="M17.500 9h3v9.500c0 1-.700 1.500-1.500 1.500" ${L}/><path d="M6.500 8.500h8M6.500 12h3.500M12 12h2.500M6.500 15.500h8" ${L}/>`),
+  brief: S(`<rect x="3" y="5.500" width="18" height="13" rx="1.500" ${L}/><path d="M3.500 6.500l8.500 7 8.500-7" ${L}/>`),
+  buch: S(`<path d="M12 6.500C10 5 7 4.500 3.500 4.500v13.500c3.500 0 6.500.500 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20" ${L}/>`),
+  handy: S(`<rect x="7" y="2.500" width="10" height="19" rx="2" ${L}/><path d="M11 18.500h2" ${L}/>`),
+  computer: S(`<rect x="5" y="8" width="14" height="11" rx="2.500" ${L}/><path d="M12 8V4.500M9.500 4.500h5" ${L}/><circle cx="9.300" cy="13" r="1.400" ${F}/><circle cx="14.700" cy="13" r="1.400" ${F}/>`),
+  weg: S(`<path d="M12 21.500s-6.500-6-6.500-11.500a6.500 6.500 0 0 1 13 0c0 5.500-6.500 11.500-6.500 11.500z" ${F}/><circle cx="12" cy="10" r="2.500" fill="#fff"/>`),
+  finger: S(`<path d="M3 9h12.500c2.500 0 2.500 3.500 0 3.500H11M11 12.500h3.500c2 0 2 3 0 3H11M11 15.500h2.500c1.700 0 1.700 2.700 0 2.700H8c-2 0-3-1-5-1z" ${L}/>`),
+  wlan: S(`<path d="M2.500 9.500c5.500-5 13.500-5 19 0M5.800 13c3.600-3.300 8.800-3.300 12.400 0M9 16.500c1.800-1.600 4.200-1.600 6 0" ${L}/><circle cx="12" cy="19.500" r="1.400" ${F}/>`),
+  pause: S(`<path d="M7 4.500h3.500v15H7zM13.500 4.500H17v15h-3.500z" ${F}/>`),
+  los: S(`<path d="M7 4.500l12 7.500-12 7.500z" ${F}/>`),
+  weiter: S(`<path d="M4.500 5l8 7-8 7zM12.500 5l8 7-8 7z" ${F}/>`),
+  ton: S(`<path d="M3.500 9.500v5h4l5 4v-13l-5 4z" ${F}/><path d="M15.500 9c1.700 1.700 1.700 4.300 0 6M18 6.500c3.200 3.200 3.200 7.800 0 11" ${L}/>`),
+  stumm: S(`<path d="M3.500 9.500v5h4l5 4v-13l-5 4z" ${F}/><path d="M16 9.500l5 5M21 9.500l-5 5" ${L}/>`),
+  voll: S(`<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" ${L}/>`),
+  qr: S(`<path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4z" ${L}/><path d="M14 14h2.500v2.500H14zM17.500 17.500H20V20h-2.500z" ${F}/>`),
+  menue: S(`<path d="M4 6.500h16M4 12h16M4 17.500h16" ${L}/>`),
+  zu: S(`<path d="M6 6l12 12M18 6L6 18" ${L}/>`),
+  auf: S(`<path d="M5 9l7 7 7-7" ${L}/>`),
+  krone: S(`<path d="M4 18h16l1.500-10-5 3.500L12 5l-4.500 6.500-5-3.500z" ${F}/>`),
+  auge: S(`<path d="M2 12c3-5 6.500-7 10-7s7 2 10 7c-3 5-6.500 7-10 7s-7-2-10-7z" ${L}/><circle cx="12" cy="12" r="3" ${F}/>`),
+  haftbefehl: S(`<path d="M6 3h9l3.500 3.500V21H6z" ${F}/><path d="M9 9h6M9 12h6" stroke="#fff" stroke-width="1.400"/><circle cx="12.500" cy="16.500" r="2.200" fill="#ffd96b"/>`),
+  zug: S(`<path d="M3 16V9h3V5.500h2.500V9H13V5h7v11z" ${F}/><path d="M15 7h3v3h-3z" fill="#fff" fill-opacity=".8"/><circle cx="6" cy="18" r="2.300" ${F}/><circle cx="11.500" cy="18" r="2.300" ${F}/><circle cx="17.500" cy="18" r="2.300" ${F}/>`),
+};

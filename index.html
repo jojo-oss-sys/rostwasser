@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#24130a">
+<meta name="description" content="Ein Western-Krimi für die Leinwand und eure Handys. Vier bis acht Spieler, am schönsten zu fünft.">
+<title>Rostwasser</title>
+<link rel="icon" href="gemeinsam/zeichen.svg" type="image/svg+xml">
+<link rel="stylesheet" href="gemeinsam/grund.css?v=2f1eda70fa">
+<link rel="stylesheet" href="start/start.css?v=2f1eda70fa">
+</head>
+<body>
+<header>
+  <h1>Rostwasser</h1>
+  <p>Eine Stadt voller Gold. Ein Sheriff, eine Bande, ein Fremder.<br>Und niemand weiß, wem er trauen kann.</p>
+</header>
+<main>
+  <section class="karte" id="mitspielen">
+    <h2>Mitspielen</h2>
+    <p>Hier auf dem Handy. Der Tischcode steht auf der Leinwand unter dem QR-Code.</p>
+    <form id="formular" novalidate>
+      <label for="code">Tischcode</label>
+      <input id="code" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="9" placeholder="5 Buchstaben" aria-describedby="fehler">
+      <p id="fehler" role="alert"></p>
+      <button class="knopf" type="submit">An den Tisch</button>
+    </form>
+  </section>
+  <section class="karte" id="leinwand">
+    <h2>Leinwand</h2>
+    <p>Auf dem Gerät öffnen, das alle sehen: ein Computer am Beamer oder am Fernseher. Die Seite bleibt während der ganzen Partie offen.</p>
+    <a class="knopf" href="leinwand.html">Stadt öffnen</a>
+  </section>
+</main>
+<section id="ablauf">
+  <ol>
+    <li><b>Stadt öffnen</b> auf dem großen Bildschirm. Dort erscheint ein QR-Code.</li>
+    <li><b>Alle scannen</b> ihn mit dem Handy, geben ihren Namen ein und suchen sich eine Figur aus.</li>
+    <li><b>Los geht’s!</b> 4 bis 8 Spieler, am schönsten zu fünft. Etwa eine Stunde. Fehlt jemand, spielt der Computer mit.</li>
+  </ol>
+  <div id="regeln"></div>
+</section>
+<noscript>Rostwasser braucht JavaScript.</noscript>
+<script type="module" src="start/start.js?v=2f1eda70fa"></script>
+</body>
+</html>

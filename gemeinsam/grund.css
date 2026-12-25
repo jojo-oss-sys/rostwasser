@@ -1,0 +1,17 @@
+/* Gemeinsame Grundlage für Handy und Leinwand: Schriften, Farben, Papier und Holz */
+@font-face { font-family: Rostwasser; src: url(rostwasser.ttf); font-display: block; }
+@font-face { font-family: 'Rostwasser Zier'; src: url(rostwasser-zier.ttf); font-display: block; }
+:root {
+  --holz: #2c1a10; --holz2: #412818; --holz3: #5a3a22; --rand: #c99a3f; --creme: #f8ebcd; --matt: #cdb48a;
+  --papier: #f1e3bf; --papier2: #e3cf9f; --tinte: #2b190e; --tinte2: #6d4f34;
+  --rost: #b4412a; --gold: #f2b92e; --tuerkis: #2fa7a0; --gruen: #5f9a3f; --nacht: #1b2340;
+  --schrift: Georgia, 'Noto Serif', 'Times New Roman', serif; --holzschrift: Rostwasser, Rockwell, Georgia, serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: var(--schrift); color: var(--creme); }
+button { font: inherit; color: inherit; }
+.z { width: 1.25em; height: 1.25em; vertical-align: -0.25em; flex: none; }
+.portraet, .rollenbild { display: block; width: 100%; height: 100%; }
+.ring { display: inline-block; width: .85em; height: .85em; border-radius: 50%; border: .2em solid; vertical-align: -.1em; }
+.ring.gold { border-color: var(--gold); } .ring.tuerkis { border-color: var(--tuerkis); } .ring.hell { border-color: #f3e6c8; box-shadow: 0 0 0 1px #0003; }
+.holzschrift { font-family: var(--holzschrift); font-weight: 400; letter-spacing: .02em; }
